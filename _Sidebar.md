@@ -1,1 +1,0 @@
-https://github.com/amandabalceskis2021/AB/wiki/BALCESKIS-CERTIFICADORA-DIGITAL
