@@ -1,4 +1,4 @@
-Welcome to the AB wiki!
+Welcome to the BALCESKIS CERTIFICADORA DIGITAL wiki!
 
 
 var container = document.getElementById("container");
